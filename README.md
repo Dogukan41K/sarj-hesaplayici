@@ -9,7 +9,7 @@ Canlı Uygulama:https://sarj-hesaplayici-o9v4jvkydvpnwqutx9tjhn.streamlit.app/
 * **Üniversite:** Bursa Uludağ Üniversitesi Gemlik Asım Kocabıyık MYO
 * **Bölüm:** Hibrit ve Elektrikli Taşıt Teknolojileri
 * **Ders:** Hibrit ve Elektrikli Taşıt Teknolojileri
-* Hazırlayanlar Doğukan Emir KARAKADILAR (332680001) Ahmet Bahadır YILMAZ (332680003)
+* **Hazırlayanlar:** Doğukan Emir KARAKADILAR (332680001) Ahmet Bahadır YILMAZ (332680003)
 * **Proje Kodu:** Proje 2.1
 
 ## 🚀 Özellikler
